@@ -1,8 +1,8 @@
-# Skills da IA — MedSafe Brasil
+# useful-skills
 
-skills autorais da equipe de IA para o Claude Code, com
+Oito skills autorais para o [Claude Code](https://claude.com/claude-code), com
 foco em pesquisa científica, machine learning, visão computacional, NLP clínico
-em português e segurança de aplicações.
+em português, segurança de aplicações e domínio do próprio projeto.
 
 ## O que é uma skill
 
@@ -44,6 +44,7 @@ chmod +x scientific-research-assistant/scripts/*.py
 | `medical-nlp-ptbr` | Texto clínico em português: extração de prontuário, negação, abreviações, doses, CID-10, de-identificação | PT |
 | `llm-app-engineer` | Aplicações LLM em produção: eval sets, RAG medido, streaming, custo, defesa contra prompt injection | EN |
 | `security-engineer` | AppSec e segurança de sistemas de IA/ML: modelagem de ameaça, revisão de código, LGPD | PT |
+| `remind-me` | Sabatina socrática sobre o seu próprio projeto — arquitetura, código, teoria e produto — em rodadas de múltipla escolha, com explicação sob demanda | EN/PT |
 
 ### Pesquisa e escrita formam um par
 
@@ -59,6 +60,13 @@ buscar → avaliar → achar a lacuna → desenhar o estudo
 A primeira termina onde a escrita começa. A segunda devolve o controle quando a
 escrita revela um buraco de pesquisa — gap sem citação, revisor alegando falta
 de originalidade, número que o estudo nunca foi desenhado para produzir.
+
+### `remind-me` é a única que pergunta em vez de produzir
+
+As outras sete entregam trabalho. Essa inverte o papel: lê o repositório e
+**sabatina você**, para que o projeto não vire uma caixa-preta que só o agente
+entende. Invocada por `/remind-me`; `/remind-me product` troca o eixo das
+perguntas do código para o produto (problema, fluxo de uso, decisões de UX).
 
 ## Duas regras que atravessam todas elas
 
